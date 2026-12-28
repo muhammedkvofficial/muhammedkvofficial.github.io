@@ -44,7 +44,7 @@ const CASES = [
     services: ['google-meta-ads-calicut'],
     name: 'Royal Trading Academy',
     kicker: 'Social Media · Graphic Design · Branding',
-    title: 'Royal Trading Academy Case Study: Instagram Design & Handling',
+    title: 'Royal Trading Academy: Instagram Design',
     description:
       'Designing one visual system for a UAE forex academy’s Instagram and handling the page day to day, across a 23.5K-follower audience.',
     lede: 'One visual system holding a 23.5K-follower forex academy together.',
