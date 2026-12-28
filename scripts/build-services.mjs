@@ -205,7 +205,7 @@ function page(s) {
   const relatedBlock = related.length
     ? `
   <section class="wrap case-next">
-    <span class="idx">Related work</span>
+    <h2 class="idx">Related work</h2>
     <div class="case-next-grid">
 ${related.map((c) => `      <a class="case-next-card reveal" href="/work/${c.slug}/">
         <span class="k">${c.kicker}</span>
@@ -289,26 +289,26 @@ ${header}
 
   <section class="wrap case-body">
     <div class="case-block reveal">
-      <span class="idx">The problem</span>
+      <h2 class="idx">The problem</h2>
       ${s.brief.map((p) => `<p>${p}</p>`).join('\n      ')}
     </div>
 
     <div class="case-block reveal">
-      <span class="idx">What the work covers</span>
+      <h2 class="idx">What the work covers</h2>
       <div class="case-steps">
 ${steps}
       </div>
     </div>
 
     <div class="case-block reveal">
-      <span class="idx">What to expect</span>
+      <h2 class="idx">What to expect</h2>
       <p>${s.outcome}</p>
       <a class="btn primary case-cta" href="#contact">Start a project <span class="arw">↗</span></a>
     </div>
   </section>
 
   <section class="wrap">
-    <span class="idx">Common questions</span>
+    <h2 class="idx">Common questions</h2>
     <div class="faq reveal">
 ${faq}
     </div>

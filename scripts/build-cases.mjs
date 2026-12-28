@@ -312,26 +312,26 @@ ${header}
 
   <section class="wrap case-body">
     <div class="case-block reveal">
-      <span class="idx">The brief</span>
+      <h2 class="idx">The brief</h2>
       ${c.brief.map((p) => `<p>${p}</p>`).join('\n      ')}
     </div>
 
     <div class="case-block reveal">
-      <span class="idx">What I did</span>
+      <h2 class="idx">What I did</h2>
       <div class="case-steps">
 ${didList}
       </div>
     </div>
 ${second}
     <div class="case-block reveal">
-      <span class="idx">Where it landed</span>
+      <h2 class="idx">Where it landed</h2>
       <p>${c.outcome}</p>
       <a class="btn primary case-cta" href="${c.liveUrl}" target="_blank" rel="noopener">Visit ${c.liveLabel} <span class="arw">↗</span></a>
     </div>
   </section>
 
   <section class="wrap case-next">
-    <span class="idx">More work</span>
+    <h2 class="idx">More work</h2>
     <div class="case-next-grid">
 ${others.map((o) => `      <a class="case-next-card reveal" href="/work/${o.slug}/">
         <span class="k">${o.kicker}</span>
