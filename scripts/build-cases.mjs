@@ -132,7 +132,7 @@ const SERVICE_LINKS = [
 /* ---------------- shared chrome ---------------- */
 
 const navLinks = `      <a href="/#about">About</a>
-      <a href="/#work">Work <sup>(12)</sup></a>
+      <a href="/#work">Work <sup>(13)</sup></a>
       <a href="/#services">Services <sup>(06)</sup></a>
       <a href="/#experience">Experience <sup>(03)</sup></a>
       <a href="/#faq">FAQ <sup>(07)</sup></a>

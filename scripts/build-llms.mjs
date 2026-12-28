@@ -48,7 +48,7 @@ Also: social media management, content and SEO copywriting, branding and graphic
 
 ${CASES.map((c) => `- [${c.name} case study](${SITE}/work/${c.slug}/): ${c.description}`).join('\n')}
 - Seven live storefronts: Desert Essence and Joker Perfumes (UAE), ZEN (Saudi Arabia), DR.IN, COLE, Elegant Bayt and Sterling. UI/UX, banner design and product design on each.
-- Brand marks: logomarks and wordmarks for Zedutoys, Elegant Bayt, Merkatyo, ZEN and sui menu.
+- Brand marks: logomarks and wordmarks for Zedutoys, Elegant Bayt, Merkatyo, ZEN, sui menu and RideWay Cabs.
 
 ## Questions and answers
 

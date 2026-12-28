@@ -34,6 +34,7 @@ const QUALITY = {
   'logo-merkatyo.jpg': 50,
   'logo-zen.jpg': 50,
   'logo-sui-menu.jpg': 50,
+  'logo-rideway-cabs.jpg': 50,
 };
 // og-image.jpg is deliberately absent: social scrapers want a plain JPEG.
 

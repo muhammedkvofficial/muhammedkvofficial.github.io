@@ -53,7 +53,7 @@ const WORK = [
     link: null,
     href: null,
     case: null,
-    body: 'Logomarks and wordmarks for Zedutoys, Elegant Bayt, Merkatyo, ZEN and sui menu.',
+    body: 'Logomarks and wordmarks for Zedutoys, Elegant Bayt, Merkatyo, ZEN, sui menu and RideWay Cabs.',
   },
 ];
 

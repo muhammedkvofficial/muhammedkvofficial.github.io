@@ -34,7 +34,7 @@ const ACHIEVEMENTS = [
   'Built a travel community&rsquo;s Instagram from an empty account to past <b>2,000 followers</b>, running the content and the Meta reel campaigns behind it.',
   'Handle Instagram design and day-to-day publishing for a UAE forex institute across a <b>23.5K-follower</b> audience, under one visual system.',
   'Delivered UI/UX, banner design and product design for <b>seven live e-commerce storefronts</b> across the UAE, Saudi Arabia and India.',
-  'Designed <b>five brand identities</b>, from monogram to full wordmark, for retail and e-commerce clients.',
+  'Designed <b>six brand identities</b>, from monogram to full wordmark, for retail and e-commerce clients.',
   'Built and designed a complete educational-toys e-commerce store, including an age-based collections system so parents shop by what a toy develops rather than by product type.',
 ];
 
@@ -58,7 +58,7 @@ const EXPERIENCE = [
   ['Zedutoys and client storefronts', 'Freelance', 'E-commerce, UI/UX &amp; Brand Design', 'India, UAE &amp; Saudi Arabia', [
     'Brand identity and store design for Zedutoys, an educational toys retailer, built around a collections system and age-based browsing.',
     'UI/UX, banner design and product design for Desert Essence, Joker Perfumes, ZEN, DR.IN, COLE, Elegant Bayt and Sterling.',
-    'Logomarks and wordmarks for Zedutoys, Elegant Bayt, Merkatyo, ZEN and sui menu.',
+    'Logomarks and wordmarks for Zedutoys, Elegant Bayt, Merkatyo, ZEN, sui menu and RideWay Cabs.',
   ]],
 ];
 
